@@ -781,9 +781,11 @@ body.is-locked { overflow: hidden; }
 }
 .partner { display: inline-flex; align-items: center; flex: none; }
 .partner img {
-    height: clamp(20px, 2.4vw, 30px);
+    /* --s (set per logo in the HTML) evens out wide and tall logos */
+    --logo-h: clamp(20px, 2.4vw, 30px);
+    height: calc(var(--logo-h) * var(--s, 1));
     width: auto;
-    opacity: 0.5;
+    opacity: 0.85;
     transition: opacity 240ms ease, transform 240ms var(--ease-out);
 }
 @media (hover: hover) and (pointer: fine) {
@@ -899,8 +901,8 @@ body.is-locked { overflow: hidden; }
 .footer { border-top: 1px solid var(--line); background: var(--surface); }
 .footer__grid {
     display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
-    gap: clamp(36px, 5vw, 72px);
+    grid-template-columns: 1.3fr 0.8fr 1.7fr 0.8fr;
+    gap: clamp(32px, 4vw, 64px);
     padding-block: clamp(56px, 7vw, 88px);
 }
 .footer__brand .logo img { height: 38px; }
@@ -930,6 +932,19 @@ body.is-locked { overflow: hidden; }
 }
 @media (hover: hover) and (pointer: fine) {
     .footer__nav a:hover, .footer__social a:hover { color: var(--text); }
+}
+.footer__contact {
+    font-style: normal;
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: var(--text-muted);
+}
+.footer__contact p { margin: 0 0 10px; }
+.footer__company { font-weight: 600; color: var(--text); }
+.footer__contact ul { display: flex; flex-direction: column; gap: 4px; }
+.footer__contact a { color: var(--text); transition: color 180ms ease; }
+@media (hover: hover) and (pointer: fine) {
+    .footer__contact a:hover { color: var(--accent); }
 }
 
 .footer__bottom {
@@ -1023,7 +1038,8 @@ body.is-locked { overflow: hidden; }
 
 /* --- Laptop: 1024–1439px --- */
 @media (max-width: 1180px) {
-    .footer__grid { grid-template-columns: 1.4fr 1fr 1fr; }
+    .footer__grid { grid-template-columns: 1fr 1.6fr 1fr; }
+    .footer__brand { grid-column: 1 / -1; }
     .header__cta { display: none; }
 }
 
@@ -1054,7 +1070,7 @@ body.is-locked { overflow: hidden; }
     .stat:nth-child(5) { grid-column: span 1; }
     .stat--feature { grid-column: span 2; }
 
-    .footer__grid { grid-template-columns: 1fr 1fr; }
+    .footer__grid { grid-template-columns: 1fr 1.6fr 1fr; }
     .footer__brand { grid-column: 1 / -1; }
 }
 
@@ -1079,6 +1095,14 @@ body.is-locked { overflow: hidden; }
 
     .section__head--split { align-items: flex-start; }
     .footer__bottom { flex-direction: column; gap: 8px; }
+    /* brand, then contact, then the two short link lists side by side */
+    .footer__grid { grid-template-columns: 1fr 1fr; gap: 28px 20px; padding-block: 40px 28px; }
+    .footer__tag { margin-top: 12px; }
+    .footer__heading { margin-bottom: 14px; }
+    .footer__nav ul, .footer__social ul { gap: 10px; }
+    .footer__bottom { padding-block: 18px; }
+    .footer__contact { grid-column: 1 / -1; order: -1; }
+    .footer__brand { order: -2; }
 }
 
 /* --- Very small phones --- */
@@ -1286,12 +1310,17 @@ html.lenis, html.lenis body { height: auto; }
     background: linear-gradient(160deg, rgba(22, 103, 255, 0.16), rgba(7, 12, 23, 0.85));
     transform: translate(-50%, -50%) rotateY(var(--a)) translateZ(var(--r));
     backface-visibility: hidden;
+    /* every plate is the same height, whatever the logo's shape */
+    box-sizing: content-box;
+    height: calc(var(--logo-h) * 1.5);
+    justify-content: center;
 }
-.is-ring .partner img { height: clamp(18px, 2vw, 28px); opacity: 0.9; }
+.is-ring .partner { --logo-h: clamp(18px, 2vw, 28px); }
+.is-ring .partner img { --logo-h: inherit; opacity: 1; }
 @media (max-width: 767px) {
     .marquee.is-ring { --r: 250px; }
     .is-ring .partner { padding: 10px 14px; border-radius: 10px; }
-    .is-ring .partner img { height: 14px; }
+    .is-ring .partner { --logo-h: 17px; }
 }
 @keyframes ringSpin { to { transform: rotateY(-360deg); } }
 

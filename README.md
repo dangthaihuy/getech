@@ -40,9 +40,10 @@ Hoặc dùng extension **Live Server** của VS Code.
 | Vị trí | File |
 | --- | --- |
 | Header + Footer | `assets/images/logo.png` |
-| Favicon / tab trình duyệt | `assets/images/favicon.png` |
+| Favicon / tab trình duyệt | `assets/images/favicon-32.png`, `assets/images/favicon.png` (192×192) |
+| Icon khi lưu ra màn hình iPhone | `assets/images/apple-touch-icon.png` (180×180, nền trắng) |
 
-Logo hiện tại là **placeholder**: khối chữ G màu xanh + chữ GETECH, nền trong suốt, 880×220. Thay bằng file cùng tên là xong — CSS đặt `height: 34px` (header) và `38px` (footer), chiều rộng tự co. PNG trong suốt hoặc SVG đều được (nếu dùng SVG thì sửa đuôi file trong `index.html`).
+Logo chính thức: biểu tượng vô cực màu xanh + chữ GETECH màu trắng (cho nền tối), nền trong suốt, 961×240. CSS đặt `height: 34px` (header) và `38px` (footer), chiều rộng tự co. Favicon chỉ dùng biểu tượng, không có chữ.
 
 ### 2. Hình ảnh
 
@@ -51,23 +52,23 @@ Tất cả đều là ảnh trừu tượng sinh sẵn, **đúng tỉ lệ layou
 | File | Dùng ở | Tỉ lệ nên giữ |
 | --- | --- | --- |
 | `images/hero.jpg` | Nền Hero | ngang, rộng (≈16:9) |
-| `images/music.jpg` | Card MUSIC | **dọc 3:4** |
-| `images/media.jpg` | Card MEDIA | **dọc 3:4** |
-| `images/content.jpg` | Card CONTENT | **dọc 3:4** |
-| `images/news-01.jpg` | Tin tức 1 | ngang 16:11 |
-| `images/news-02.jpg` | Tin tức 2 | ngang 16:11 |
-| `images/news-03.jpg` | Tin tức 3 | ngang 16:11 |
-| `images/about-01.jpg` | Ảnh lớn mục Về chúng tôi | ngang 15:11 |
-| `images/about-02.jpg` | Ảnh nhỏ chồng lên | dọc 5:6 |
-| `images/og-image.jpg` | Ảnh khi share link | **1200×630** |
+| `images/music.jpg` | Card MUSIC — phòng thu | **dọc 3:4** |
+| `images/media.jpg` | Card MEDIA (ảnh ngang, `object-position` giữ laptop trong khung) | **dọc 3:4** |
+| `images/content.jpg` | Card CONTENT — màn hình nội dung | **dọc 3:4** |
+| `images/news-01.jpg` | Tin tức 1 — phòng họp văn phòng GETECH | ngang 16:11 |
+| `images/news-02.jpg` | Tin tức 2 — đội ngũ (ảnh dọc, `object-position` giữ 2 laptop có logo trong khung) | ngang 16:11 |
+| `images/news-03.jpg` | Tin tức 3 — hợp tác | ngang 16:11 |
+| `images/about-01.jpg` | Ảnh lớn mục Về chúng tôi (ảnh thật) | ngang 15:11 |
+| `images/about-02.jpg` | Ảnh nhỏ chồng lên — đội ngũ (ảnh thật) | dọc 5:6 |
+| `images/og-image.jpg` | Ảnh khi share link — logo chính thức | **1200×630** |
 
-Trong `index.html`, mỗi chỗ đều có comment `<!-- Replace with GETECH official image -->`. Nhớ sửa cả `alt=""` cho đúng nội dung ảnh thật.
+Ảnh nào còn là placeholder thì trong `index.html` vẫn có comment `<!-- Replace with GETECH official image -->`. Nhớ sửa cả `alt=""` cho đúng nội dung ảnh thật.
 
 > Ảnh placeholder có chữ mờ ở góc (HERO, MUSIC, NEWS 01…) để bạn biết đang xem file nào. Thay file là mất.
 
 ### 3. Logo đối tác
 
-`assets/partners/` — `meta.png`, `youtube.png`, `tiktok.png`, `epidemic-sound.png`, `warner-music.png`, `soundcloud.png`.
+`assets/partners/` — `meta.svg`, `youtube.svg`, `tiktok.svg`, `epidemic-sound.svg`, `warner-music.svg`, `soundcloud.svg` (logo màu thương hiệu, phần chữ đen đổi sang trắng cho hợp nền tối; khi thêm logo mới, chỉnh `--s` trong `index.html` để logo rộng/cao trông cân nhau).
 
 Hiện là chữ trắng trên nền trong suốt. Thay bằng **logo trắng, nền trong suốt**. CSS đặt `height: 20–30px` và `opacity: .5`, sáng lên khi hover — nên logo màu sẫm sẽ chìm.
 
@@ -87,7 +88,7 @@ Sửa duy nhất khối `:root` ở đầu `css/style.css` — mọi màu khác 
 
 | Nội dung | Vị trí |
 | --- | --- |
-| Email liên hệ | `index.html` — `mailto:contact@getech.vn` (mục CTA) |
+| Thông tin liên hệ | `index.html` — nút email + hotline ở mục CTA, cột LIÊN HỆ ở footer, khối `application/ld+json` trong `<head>` (đã điền: info@getech-media.com, (+84) 846 222 560, Khu liên kề 03, P. Thành Vinh, Nghệ An) |
 | Link mạng xã hội | `index.html` — footer, 4 thẻ `href="#"` có `data-soon` |
 | Domain thật | `index.html` — thẻ `<link rel="canonical">` |
 | Năm thành lập | `index.html` — khối `.about__badge` (đang để 2026) |

@@ -71,11 +71,33 @@ const translations = {
         'cta.eyebrow':     'LIÊN HỆ',
         'cta.title':       'HÃY CÙNG TẠO NÊN<br>ĐIỀU GÌ ĐÓ LAN TỎA',
         'cta.text':        'Bạn có một dự án âm nhạc, một chiến dịch truyền thông hay một ý tưởng nội dung số? Hãy nói chuyện với chúng tôi.',
-        'cta.btn2':        'TẢI HỒ SƠ NĂNG LỰC',
 
         'footer.explore':  'KHÁM PHÁ',
         'footer.follow':   'THEO DÕI',
-        'footer.made':     'Media Tech Company — Việt Nam',
+        'footer.contact':  'LIÊN HỆ',
+        'footer.company':  'Công ty TNHH Getech',
+        'footer.hotline':  'Hotline',
+        'footer.made':     'Getech Company',
+
+        'footer.address':  'Khu liên kề 03, Phường Thành Vinh,<br>Tỉnh Nghệ An, Việt Nam',
+        'footer.copy':     '© 2026 Công ty TNHH Getech. All Rights Reserved.',
+
+        'img.about1':      'Không gian dựng video và sản xuất nội dung của GETECH',
+        'img.about2':      'Đội ngũ GETECH',
+        'img.music':       'Phòng thu âm với bàn phím, loa và màn hình phối nhạc',
+        'img.media':       'Phát hành, quảng bá và truyền thông',
+        'img.content':     'Sáng tạo nội dung số',
+        'img.news1':       'Phòng họp tại văn phòng GETECH',
+        'img.news2':       'Đội ngũ GETECH làm việc nhóm',
+        'img.news3':       'Hoạt động hợp tác của GETECH',
+
+        'a11y.skip':       'Bỏ qua tới nội dung chính',
+        'a11y.logo':       'GETECH - về đầu trang',
+        'a11y.nav':        'Điều hướng chính',
+        'a11y.navMobile':  'Điều hướng di động',
+        'a11y.navFooter':  'Điều hướng chân trang',
+        'a11y.lang':       'Chọn ngôn ngữ',
+        'a11y.top':        'Về đầu trang',
 
         'ui.soon':         'Nội dung đang được hoàn thiện. Coming soon.',
         'ui.menuOpen':     'Mở menu',
@@ -88,18 +110,18 @@ const translations = {
         'nav.services':    'SERVICES',
         'nav.news':        'NEWS',
         'nav.contact':     'CONTACT',
-        'nav.cta':         'GET IN TOUCH',
+        'nav.cta':         'WORK WITH US',
 
         'hero.eyebrow':    'MEDIA TECH COMPANY — VIETNAM',
         'hero.kicker':     'MEDIA × TECHNOLOGY × CREATIVITY',
-        'hero.lead':       'Connecting technology and creativity to build music, entertainment and digital experiences that travel from Vietnam to the world.',
+        'hero.lead':       'Connecting technology and creativity to create music, entertainment and digital experiences that reach from Vietnam to audiences around the world.',
         'hero.cta1':       'EXPLORE GETECH',
         'hero.cta2':       'CONTACT US',
-        'hero.scroll':     'SCROLL',
+        'hero.scroll':     'SCROLL DOWN',
 
         'about.eyebrow':   'ABOUT US',
-        'about.title':     'A MEDIA TECH BRAND<br>BUILT IN VIETNAM',
-        'about.body':      'At GETECH we are building a trusted Media Tech brand across communications and digital content — joining technology with creativity to craft music, entertainment and digital experiences that carry real value and real reach.',
+        'about.title':     'A MEDIA TECH BRAND<br>FROM VIETNAM<br>TO THE WORLD',
+        'about.body':      'At GETECH, we aim to build a trusted Media Tech brand in media and digital content creation — connecting technology and creativity to create high-quality music, entertainment and digital experiences with real value and wide reach.',
         'pill.tech':       'TECHNOLOGY',
         'pill.media':      'MEDIA',
         'pill.music':      'MUSIC',
@@ -109,21 +131,21 @@ const translations = {
         'services.eyebrow':'SERVICES',
         'services.title':  'WHAT WE DO',
         'svc.music':       'MUSIC PRODUCTION AND DISTRIBUTION',
-        'svc.media':       'RELEASE, PROMOTION AND COMMUNICATIONS',
-        'svc.content':     'CONTENT CREATION ACROSS DIVERSE FORMATS',
+        'svc.media':       'PUBLISHING, PROMOTION AND COMMUNICATIONS',
+        'svc.content':     'CONTENT CREATION ACROSS A WIDE RANGE OF TOPICS',
 
         'stats.eyebrow':   'OUR ECOSYSTEM',
-        'stats.title':     'A SOCIAL MEDIA NETWORK<br>ACROSS EVERY PLATFORM',
+        'stats.title':     'A DIVERSE SOCIAL MEDIA NETWORK<br>ACROSS MULTIPLE PLATFORMS',
         'stat.views':      'VIEWS',
         'stat.channels':   'CHANNELS',
-        'stat.followers':  'FOLLOWERS',
+        'stat.followers':  'SUBSCRIBERS & FOLLOWERS',
         'stat.songs':      'SONGS',
         'stat.artists':    'ARTISTS',
 
         'partners.eyebrow':'PARTNERS',
         'partners.title':  'OUR PARTNERS',
 
-        'news.eyebrow':    'NEWSROOM',
+        'news.eyebrow':    'NEWS',
         'news.title':      'LATEST NEWS',
         'news.all':        'VIEW ALL',
         'news.cat1':       'OFFICE',
@@ -131,13 +153,35 @@ const translations = {
         'news.cat3':       'PARTNERSHIP',
 
         'cta.eyebrow':     'CONTACT',
-        'cta.title':       'LET US BUILD<br>SOMETHING THAT TRAVELS',
-        'cta.text':        'Have a music project, a campaign or a digital content idea? Let us talk.',
-        'cta.btn2':        'DOWNLOAD PROFILE',
+        'cta.title':       'LET\'S CREATE<br>SOMETHING THAT RESONATES',
+        'cta.text':        'Have a music project, a media campaign or a digital content idea? Let\'s talk.',
 
         'footer.explore':  'EXPLORE',
         'footer.follow':   'FOLLOW',
-        'footer.made':     'Media Tech Company — Vietnam',
+        'footer.contact':  'CONTACT',
+        'footer.company':  'Getech Company Limited',
+        'footer.hotline':  'Hotline',
+        'footer.made':     'Getech Company',
+
+        'footer.address':  'Lien Ke Area 03, Thanh Vinh Ward,<br>Nghe An Province, Vietnam',
+        'footer.copy':     '© 2026 Getech Company Limited. All Rights Reserved.',
+
+        'img.about1':      'GETECH video editing and content production setup',
+        'img.about2':      'The GETECH team',
+        'img.music':       'Recording studio with keyboard, speakers and a mixing screen',
+        'img.media':       'Publishing, promotion and communications',
+        'img.content':     'Digital content creation',
+        'img.news1':       'Meeting room at the GETECH office',
+        'img.news2':       'The GETECH team working together',
+        'img.news3':       'GETECH partnership activities',
+
+        'a11y.skip':       'Skip to main content',
+        'a11y.logo':       'GETECH - back to top',
+        'a11y.nav':        'Main navigation',
+        'a11y.navMobile':  'Mobile navigation',
+        'a11y.navFooter':  'Footer navigation',
+        'a11y.lang':       'Choose language',
+        'a11y.top':        'Back to top',
 
         'ui.soon':         'This section is on the way. Coming soon.',
         'ui.menuOpen':     'Open menu',
@@ -313,6 +357,15 @@ function initLanguage() {
     const apply = (lang) => {
         if (!translations[lang]) return;
         currentLang = lang;
+
+        // data-i18n-attr="alt:key; aria-label:key" translates attributes
+        $$('[data-i18n-attr]').forEach((node) => {
+            node.dataset.i18nAttr.split(';').forEach((pair) => {
+                const [attr, key] = pair.split(':').map((part) => part.trim());
+                const value = translations[lang][key];
+                if (attr && value !== undefined) node.setAttribute(attr, value);
+            });
+        });
 
         $$('[data-i18n]').forEach((node) => {
             const value = translations[lang][node.dataset.i18n];

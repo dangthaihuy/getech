@@ -1,5 +1,5 @@
 /* =========================================================================
-   GETECH — Cinematic 3D layer (ES module)
+   GETECH — Cinematic 3D layer
 
    The page stops behaving like a document and plays like a film:
      • Every section becomes a full-screen "scene" stacked on a fixed stage.
@@ -8,7 +8,7 @@
      • One WebGL particle system morphs between a shape per scene:
          sphere → sound terrain → vinyl → data columns → warp tunnel
          → galaxy → sphere
-     • Letting go mid-transition finishes it (soft chapter snapping).
+     • Letting go mid-transition holds that in-between frame (no snapping).
 
    Libraries (pinned in the <script type="importmap"> in index.html):
      three · gsap (+ ScrollTrigger, SplitText) · lenis
@@ -18,7 +18,15 @@
      motion is off. We report back through window.__motionState + events:
        'motion:ready'     — film is built, preloader may lift
        'motion:fallback'  — something failed, script.js restores the 2D page
+
+   Loaded as a classic deferred script (not type="module") so the page also
+   works when index.html is opened straight from disk: browsers refuse to
+   load local module files over file://. Libraries still come in through
+   import(), which reads the importmap.
    ========================================================================= */
+
+(() => {
+'use strict';
 
 const root   = document.documentElement;
 const main   = document.getElementById('main');
@@ -27,7 +35,8 @@ const canvas = document.getElementById('hero3d');
 
 if (root.classList.contains('has-3d') && main && hero && canvas) {
     // GSAP owns every entrance now. Pull elements out of the CSS reveal
-    // system before script.js's observer is attached (modules run first).
+    // system before script.js's observer is attached (deferred scripts run
+    // before DOMContentLoaded, when script.js initialises).
     document.querySelectorAll('.reveal').forEach((el) => el.classList.remove('reveal'));
 
     boot().catch((error) => {
@@ -1018,14 +1027,22 @@ function buildFilm({ gsap, ScrollTrigger, lenis, scene, stage, chars }) {
             leave(t, el.news, { scale: 0.8, z: -200, duration: TR * 0.8, ease: 'power2.in' });
         },
         contact(t) {
-            // Rises just enough for the footer to roll in beneath it
+            // Rises just enough for the footer to roll in beneath it. On short
+            // screens the footer is too tall for that: the CTA would be cut in
+            // half at the top edge, so it drifts up and fades out instead.
             const inner = $('.cta__inner', el.contact);
-            const lift = () => {
+            const need = () => {
                 const footerH = el.footer ? el.footer.offsetHeight : 0;
                 const bottom = inner ? inner.offsetTop + inner.offsetHeight : el.contact.offsetHeight / 2;
-                return -Math.max(0, bottom + 24 - (stageH() - footerH));
+                return Math.max(0, bottom + 24 - (stageH() - footerH));
             };
-            tl.to(el.contact, { y: lift, scale: 0.94, duration: TR }, t);
+            const fits = () => need() <= (inner ? inner.offsetTop : 0) - 12;
+            tl.to(el.contact, {
+                y: () => (fits() ? -need() : -stageH() * 0.12),
+                opacity: () => (fits() ? 1 : 0),
+                scale: 0.94,
+                duration: TR
+            }, t);
         }
     };
 
@@ -1243,3 +1260,5 @@ function initTilt(gsap) {
         card.addEventListener('pointerleave', () => { rotX(0); rotY(0); });
     });
 }
+
+})();
