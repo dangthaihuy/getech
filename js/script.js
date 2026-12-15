@@ -28,9 +28,8 @@ const translations = {
         'nav.contact':     'LIÊN HỆ',
         'nav.cta':         'HỢP TÁC',
 
-        'hero.eyebrow':    'MEDIA TECH COMPANY — VIỆT NAM',
         'hero.kicker':     'MEDIA × TECHNOLOGY × CREATIVITY',
-        'hero.lead':       'Kết nối công nghệ và sáng tạo để tạo nên những sản phẩm âm nhạc, giải trí và trải nghiệm số có sức lan tỏa từ Việt Nam đến thị trường quốc tế.',
+        'hero.lead':       'GETECH ứng dụng công nghệ số và tư duy đổi mới để phát triển các sản phẩm âm nhạc, video và nội dung giải trí chất lượng cao - nhằm mang đến trải nghiệm giá trị cho khán giả và lan tỏa bản sắc Việt Nam ra thế giới.',
         'hero.cta1':       'EXPLORE GETECH',
         'hero.cta2':       'CONTACT US',
         'hero.scroll':     'CUỘN XUỐNG',
@@ -69,13 +68,13 @@ const translations = {
         'news.cat3':       'HỢP TÁC',
 
         'cta.eyebrow':     'LIÊN HỆ',
-        'cta.title':       'HÃY CÙNG TẠO NÊN<br>ĐIỀU GÌ ĐÓ LAN TỎA',
-        'cta.text':        'Bạn có một dự án âm nhạc, một chiến dịch truyền thông hay một ý tưởng nội dung số? Hãy nói chuyện với chúng tôi.',
+        'cta.title':       'CÙNG GETECH KIẾN TẠO<br>NHỮNG GIÁ TRỊ MỚI',
+        'cta.text':        'Bạn đang tìm kiếm đối tác trong lĩnh vực âm nhạc, video hay nội dung giải trí số? GETECH sẵn sàng kết nối, đồng hành và hiện thực hóa những ý tưởng bằng công nghệ cùng tư duy sáng tạo.',
 
         'footer.explore':  'KHÁM PHÁ',
         'footer.follow':   'THEO DÕI',
         'footer.contact':  'LIÊN HỆ',
-        'footer.company':  'Công ty TNHH Getech',
+        'footer.company':  'CÔNG TY TNHH GETECH',
         'footer.hotline':  'Hotline',
         'footer.made':     'Getech Company',
 
@@ -112,9 +111,8 @@ const translations = {
         'nav.contact':     'CONTACT',
         'nav.cta':         'WORK WITH US',
 
-        'hero.eyebrow':    'MEDIA TECH COMPANY — VIETNAM',
         'hero.kicker':     'MEDIA × TECHNOLOGY × CREATIVITY',
-        'hero.lead':       'Connecting technology and creativity to create music, entertainment and digital experiences that reach from Vietnam to audiences around the world.',
+        'hero.lead':       'GETECH applies digital technology and innovative thinking to develop high-quality music, video and entertainment content — delivering meaningful experiences to audiences and sharing Vietnamese identity with the world.',
         'hero.cta1':       'EXPLORE GETECH',
         'hero.cta2':       'CONTACT US',
         'hero.scroll':     'SCROLL DOWN',
@@ -153,17 +151,17 @@ const translations = {
         'news.cat3':       'PARTNERSHIP',
 
         'cta.eyebrow':     'CONTACT',
-        'cta.title':       'LET\'S CREATE<br>SOMETHING THAT RESONATES',
-        'cta.text':        'Have a music project, a media campaign or a digital content idea? Let\'s talk.',
+        'cta.title':       'CREATING NEW VALUE<br>TOGETHER WITH GETECH',
+        'cta.text':        'Looking for a partner in music, video or digital entertainment content? GETECH is ready to connect, work alongside you and bring your ideas to life through technology and creative thinking.',
 
         'footer.explore':  'EXPLORE',
         'footer.follow':   'FOLLOW',
         'footer.contact':  'CONTACT',
-        'footer.company':  'Getech Company Limited',
+        'footer.company':  'GETECH COMPANY LIMITED',
         'footer.hotline':  'Hotline',
         'footer.made':     'Getech Company',
 
-        'footer.address':  'Lien Ke Area 03, Thanh Vinh Ward,<br>Nghe An Province, Vietnam',
+        'footer.address':  'Adjacent Residential Area No. 03, Thanh Vinh Ward,<br>Nghe An Province, Vietnam',
         'footer.copy':     '© 2026 Getech Company Limited. All Rights Reserved.',
 
         'img.about1':      'GETECH video editing and content production setup',

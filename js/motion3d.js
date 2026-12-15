@@ -772,7 +772,7 @@ function buildIntro(gsap, SplitText, scene) {
     const title = hero.querySelector('.hero__title');
     const word  = hero.querySelector('.hero__word');
     const cue   = hero.querySelector('.hero__scroll');
-    const copy  = hero.querySelectorAll('.hero__eyebrow, .hero__kicker, .hero__lead, .hero__actions');
+    const copy  = hero.querySelectorAll('.hero__kicker, .hero__lead, .hero__actions');
 
     // GETECH is a brand mark — never translated — so splitting it is safe.
     const split = new SplitText(word, { type: 'chars', charsClass: 'hero__char' });
@@ -983,7 +983,7 @@ function buildFilm({ gsap, ScrollTrigger, lenis, scene, stage, chars }) {
     /* ---- Scene exits -------------------------------------------------- */
     const exits = {
         home(t) {
-            const copy = $$('.hero__eyebrow, .hero__kicker, .hero__lead, .hero__actions', hero);
+            const copy = $$('.hero__kicker, .hero__lead, .hero__actions', hero);
             // fromTo + immediateRender:false: safe even if the intro is still running
             tl.fromTo(copy, { y: 0, opacity: 1 },
                 { y: -60, opacity: 0, duration: TR * 0.45, stagger: 0.04, ease: 'power2.in', immediateRender: false }, t);
@@ -1036,7 +1036,7 @@ function buildFilm({ gsap, ScrollTrigger, lenis, scene, stage, chars }) {
                 const bottom = inner ? inner.offsetTop + inner.offsetHeight : el.contact.offsetHeight / 2;
                 return Math.max(0, bottom + 24 - (stageH() - footerH));
             };
-            const fits = () => need() <= (inner ? inner.offsetTop : 0) - 12;
+            const fits = () => need() <= (inner ? inner.offsetTop : 0) - 4;
             tl.to(el.contact, {
                 y: () => (fits() ? -need() : -stageH() * 0.12),
                 opacity: () => (fits() ? 1 : 0),
